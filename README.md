@@ -2,7 +2,7 @@
 
 # 🚪 Get the fuck out of my house
 
-🐛 **Bugs, Mod Compatibility & Suggestions:** [GitHub Issues](https://github.com/samir-araujo/rimworld-get-the-fuck-out-of-my-house/issues)
+🐛 **Bugs, Mod Compatibility & Suggestions:** [GitHub Issues](https://github.com/samir-araujo/rimworld-get-the-fuck-out-of-my-house/issues) • [Steam Workshop Discussions](https://steamcommunity.com/sharedfiles/filedetails/?id=3864007241)
 
 ---
 
