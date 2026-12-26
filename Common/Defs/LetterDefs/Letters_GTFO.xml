@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <LetterDef>
+    <defName>GTFO_VisitRequest</defName>
+    <letterClass>GetTheFuckOutOfMyHouse.ChoiceLetter_VisitRequest</letterClass>
+    <color>(120, 175, 220)</color>
+    <flashColor>(170, 210, 245)</flashColor>
+    <flashInterval>90</flashInterval>
+    <arriveSound>LetterArrive_Good</arriveSound>
+  </LetterDef>
+
+  <LetterDef>
+    <defName>GTFO_JoinRequest</defName>
+    <letterClass>GetTheFuckOutOfMyHouse.ChoiceLetter_JoinRequest</letterClass>
+    <color>(130, 200, 145)</color>
+    <flashColor>(180, 235, 190)</flashColor>
+    <flashInterval>90</flashInterval>
+    <arriveSound>LetterArrive_Good</arriveSound>
+  </LetterDef>
+</Defs>

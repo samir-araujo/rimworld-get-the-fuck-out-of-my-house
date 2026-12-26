@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>GTFO_Visitors</defName>
+    <label>visitors</label>
+    <description>Manage current visitors on the map, configure visitor zones, and send visitors away without penalty.</description>
+    <tabWindowClass>GetTheFuckOutOfMyHouse.MainTabWindow_Visitors</tabWindowClass>
+    <order>67</order>
+    <validWithoutMap>false</validWithoutMap>
+    <minimized>false</minimized>
+  </MainButtonDef>
+</Defs>

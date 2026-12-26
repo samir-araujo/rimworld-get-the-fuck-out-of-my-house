@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- General -->
+  <GTFO_ModName>Get the fuck out of my house</GTFO_ModName>
+  <GTFO_UnknownFaction>Facção desconhecida</GTFO_UnknownFaction>
+  <GTFO_DefaultVisitorAreaName>Área de Visitantes</GTFO_DefaultVisitorAreaName>
+
+  <!-- Settings -->
+  <GTFO_Settings_SectionResources>Recursos da Colônia</GTFO_Settings_SectionResources>
+  <GTFO_Settings_AllowColonyFood>Permitir que visitantes comam comida da colônia</GTFO_Settings_AllowColonyFood>
+  <GTFO_Settings_AllowColonyFood_Desc>Quando desativado, visitantes não podem comer refeições guardadas na colônia, dentro de cômodos, na área residencial ou de dispensadores de pasta nutritiva. Eles ainda podem comer comida do próprio inventário.</GTFO_Settings_AllowColonyFood_Desc>
+  <GTFO_Settings_AllowColonyBeds>Permitir que visitantes usem camas da colônia</GTFO_Settings_AllowColonyBeds>
+  <GTFO_Settings_AllowColonyBeds_Desc>Quando desativado, visitantes saudáveis não podem dormir nas camas da sua colônia. Colonos ainda podem resgatar visitantes caídos para camas médicas.</GTFO_Settings_AllowColonyBeds_Desc>
+
+  <GTFO_Settings_SectionArrivals>Aprovação e Limite de Visitas</GTFO_Settings_SectionArrivals>
+  <GTFO_Settings_RequireCallAhead>Exigir que visitantes liguem antes de ir</GTFO_Settings_RequireCallAhead>
+  <GTFO_Settings_RequireCallAhead_Desc>Quando ativado, grupos de visitantes enviam uma notificação pedindo permissão antes de entrar no mapa. Recusar não gera penalidade de relacionamento.</GTFO_Settings_RequireCallAhead_Desc>
+  <GTFO_Settings_CallAheadTimeout>Expiração do pedido de visita: {0} horas</GTFO_Settings_CallAheadTimeout>
+  <GTFO_Settings_CallAheadTimeout_Desc>Quantas horas no jogo o pedido de visita fica aberto antes de expirar sem penalidade.</GTFO_Settings_CallAheadTimeout_Desc>
+  <GTFO_Settings_LimitMaxVisitors>Limitar quantidade máxima de visitantes simultâneos</GTFO_Settings_LimitMaxVisitors>
+  <GTFO_Settings_LimitMaxVisitors_Desc>Impede que grupos de visitantes ultrapassem o limite máximo de visitantes ativos no mapa ao mesmo tempo.</GTFO_Settings_LimitMaxVisitors_Desc>
+  <GTFO_Settings_MaxVisitors>Máximo de visitantes simultâneos: {0}</GTFO_Settings_MaxVisitors>
+  <GTFO_Settings_MaxVisitors_Desc>Quantidade máxima de visitantes permitidos no mapa ao mesmo tempo. Defina 0 para bloquear todas as visitas comuns.</GTFO_Settings_MaxVisitors_Desc>
+
+  <GTFO_Settings_SectionStayDuration>Tempo de Estadia</GTFO_Settings_SectionStayDuration>
+  <GTFO_Settings_CustomStayDuration>Usar faixa personalizada de tempo de estadia</GTFO_Settings_CustomStayDuration>
+  <GTFO_Settings_CustomStayDuration_Desc>Define por quanto tempo os grupos de visitantes permanecem no mapa antes de irem embora.</GTFO_Settings_CustomStayDuration_Desc>
+  <GTFO_Settings_MinStayHours>Estadia mínima: {0} horas</GTFO_Settings_MinStayHours>
+  <GTFO_Settings_MinStayHours_Desc>Tempo mínimo (em horas do jogo) que os visitantes ficam no mapa.</GTFO_Settings_MinStayHours_Desc>
+  <GTFO_Settings_MaxStayHours>Estadia máxima: {0} horas</GTFO_Settings_MaxStayHours>
+  <GTFO_Settings_MaxStayHours_Desc>Tempo máximo (em horas do jogo) que os visitantes ficam no mapa.</GTFO_Settings_MaxStayHours_Desc>
+
+  <GTFO_Settings_SectionJoining>Entrada na Colônia</GTFO_Settings_SectionJoining>
+  <GTFO_Settings_RequireApprovalToJoin>Exigir aprovação antes de andarilhos se juntarem</GTFO_Settings_RequireApprovalToJoin>
+  <GTFO_Settings_RequireApprovalToJoin_Desc>Quando ativado, andarilhos que querem se juntar à colônia precisam perguntar antes. Clicar na notificação abre a ficha completa e o resumo de saúde para ajudar na decisão.</GTFO_Settings_RequireApprovalToJoin_Desc>
+  <GTFO_Settings_JoinTimeout>Expiração do pedido de entrada: {0} horas</GTFO_Settings_JoinTimeout>
+  <GTFO_Settings_JoinTimeout_Desc>Quantas horas no jogo o pedido de entrada fica aberto antes de expirar.</GTFO_Settings_JoinTimeout_Desc>
+
+  <GTFO_Settings_SectionDebug>Diagnóstico</GTFO_Settings_SectionDebug>
+  <GTFO_Settings_EnableDebugLogging>Ativar mensagens de log de debug</GTFO_Settings_EnableDebugLogging>
+  <GTFO_Settings_EnableDebugLogging_Desc>Quando ativado, registra mensagens detalhadas no log de debug do RimWorld para ajudar a diagnosticar o comportamento dos visitantes. Desativado por padrão.</GTFO_Settings_EnableDebugLogging_Desc>
+
+  <GTFO_Settings_ResetDefaults>Restaurar padrões</GTFO_Settings_ResetDefaults>
+
+  <!-- Visitors Tab -->
+  <GTFO_Tab_Title>Visitantes</GTFO_Tab_Title>
+  <GTFO_Tab_NoMap>Nenhum mapa de colônia ativo.</GTFO_Tab_NoMap>
+  <GTFO_Tab_SendAllAway>Mandar todos embora</GTFO_Tab_SendAllAway>
+  <GTFO_Tab_ModSettings>Opções do mod...</GTFO_Tab_ModSettings>
+  <GTFO_Tab_ZoneLabel>Zona de visitantes:</GTFO_Tab_ZoneLabel>
+  <GTFO_Tab_SelectArea>Selecionar área...</GTFO_Tab_SelectArea>
+  <GTFO_Tab_NoneArea>Nenhuma</GTFO_Tab_NoneArea>
+  <GTFO_Tab_CreateVisitorArea>+ Nova Área de Visitantes</GTFO_Tab_CreateVisitorArea>
+  <GTFO_Tab_AreaCreatedMsg>Área permitida "{0}" criada para visitantes. Use Arquiteto &gt; Zona para pintá-la.</GTFO_Tab_AreaCreatedMsg>
+  <GTFO_Tab_AreaLimitReached>Não foi possível criar uma nova área: limite máximo de áreas permitidas atingido.</GTFO_Tab_AreaLimitReached>
+
+  <GTFO_ZoneMode_Unrestricted>Sem restrição</GTFO_ZoneMode_Unrestricted>
+  <GTFO_ZoneMode_AllowOnly>Permitir apenas na zona</GTFO_ZoneMode_AllowOnly>
+  <GTFO_ZoneMode_Block>Bloquear zona (proibir entrada)</GTFO_ZoneMode_Block>
+
+  <GTFO_Tab_CountLimited>Visitantes: {0} / {1}</GTFO_Tab_CountLimited>
+  <GTFO_Tab_CountUnlimited>Visitantes: {0}</GTFO_Tab_CountUnlimited>
+  <GTFO_Tab_FoodAllowed>Comida da base: Permitida</GTFO_Tab_FoodAllowed>
+  <GTFO_Tab_FoodBlocked>Comida da base: Bloqueada</GTFO_Tab_FoodBlocked>
+  <GTFO_Tab_BedsAllowed>Camas da base: Permitidas</GTFO_Tab_BedsAllowed>
+  <GTFO_Tab_BedsBlocked>Camas da base: Bloqueadas</GTFO_Tab_BedsBlocked>
+
+  <GTFO_Tab_ColName>Nome</GTFO_Tab_ColName>
+  <GTFO_Tab_ColFaction>Facção</GTFO_Tab_ColFaction>
+  <GTFO_Tab_ColActivity>Atividade</GTFO_Tab_ColActivity>
+  <GTFO_Tab_ColTimeLeft>Tempo restante</GTFO_Tab_ColTimeLeft>
+  <GTFO_Tab_ColActions>Ações</GTFO_Tab_ColActions>
+  <GTFO_Tab_NoVisitors>Não há visitantes neste mapa no momento.</GTFO_Tab_NoVisitors>
+  <GTFO_Tab_Leaving>Saindo</GTFO_Tab_Leaving>
+  <GTFO_Tab_SendAway>Mandar embora</GTFO_Tab_SendAway>
+  <GTFO_Tab_SendGroup>Mandar grupo</GTFO_Tab_SendGroup>
+
+  <!-- Dismissal Messages -->
+  <GTFO_Message_VisitorSentAway>{0} foi convidado a se retirar (sem penalidade de relacionamento).</GTFO_Message_VisitorSentAway>
+  <GTFO_Message_GroupSentAway>{0} visitante(s) de {1} foram convidados a se retirar (sem penalidade de relacionamento).</GTFO_Message_GroupSentAway>
+  <GTFO_Message_AllVisitorsSentAway>Todos os {0} visitante(s) no mapa foram convidados a se retirar (sem penalidade de relacionamento).</GTFO_Message_AllVisitorsSentAway>
+
+  <!-- Call Ahead Visit Request -->
+  <GTFO_VisitRequest_Label>Pedido de visita: {0}</GTFO_VisitRequest_Label>
+  <GTFO_VisitRequest_Title>Pedido de visita de {0}</GTFO_VisitRequest_Title>
+  <GTFO_VisitRequest_Text>Um grupo de visitantes de {0} está ligando antes para perguntar se pode visitar sua colônia.\n\nVocê pode aceitar a visita ou recusar educadamente sem nenhuma penalidade de relacionamento.</GTFO_VisitRequest_Text>
+  <GTFO_VisitRequest_Accept>Aceitar visita</GTFO_VisitRequest_Accept>
+  <GTFO_VisitRequest_Decline>Recusar (sem penalidade)</GTFO_VisitRequest_Decline>
+  <GTFO_VisitRequest_MaxReached>Limite de visitantes atingido ({0}/{1})</GTFO_VisitRequest_MaxReached>
+  <GTFO_VisitRequest_DeclinedMsg>Você recusou educadamente o pedido de visita de {0}.</GTFO_VisitRequest_DeclinedMsg>
+
+  <!-- Wanderer Join Request -->
+  <GTFO_JoinRequest_Label>Pedido de entrada: {0}</GTFO_JoinRequest_Label>
+  <GTFO_JoinRequest_Title>{0} quer se juntar</GTFO_JoinRequest_Title>
+  <GTFO_JoinRequest_Text>{0} está pedindo para se juntar à sua colônia. Abra esta carta para ver a ficha completa antes de decidir.</GTFO_JoinRequest_Text>
+  <GTFO_JoinRequest_DialogHeader>{0} quer se juntar à sua colônia</GTFO_JoinRequest_DialogHeader>
+  <GTFO_JoinRequest_DialogSubtitle>Analise habilidades, traços, histórico e saúde antes de decidir.</GTFO_JoinRequest_DialogSubtitle>
+  <GTFO_JoinRequest_Accept>Aceitar na colônia</GTFO_JoinRequest_Accept>
+  <GTFO_JoinRequest_Decline>Recusar</GTFO_JoinRequest_Decline>
+  <GTFO_JoinRequest_DecideLater>Decidir depois</GTFO_JoinRequest_DecideLater>
+  <GTFO_JoinRequest_SummaryBasics>Perfil</GTFO_JoinRequest_SummaryBasics>
+  <GTFO_JoinRequest_Age>Idade: {0}</GTFO_JoinRequest_Age>
+  <GTFO_JoinRequest_Gender>Gênero: {0}</GTFO_JoinRequest_Gender>
+  <GTFO_JoinRequest_Xenotype>Xenótipo: {0}</GTFO_JoinRequest_Xenotype>
+  <GTFO_JoinRequest_Ideo>Ideologia: {0}</GTFO_JoinRequest_Ideo>
+  <GTFO_JoinRequest_SummaryHealth>Saúde e Condições</GTFO_JoinRequest_SummaryHealth>
+  <GTFO_JoinRequest_Healthy>Saudável (sem condições visíveis)</GTFO_JoinRequest_Healthy>
+  <GTFO_JoinRequest_SummaryGear>Roupas e Equipamentos</GTFO_JoinRequest_SummaryGear>
+  <GTFO_JoinRequest_None>Nenhum</GTFO_JoinRequest_None>
+  <GTFO_JoinRequest_AcceptedLetterLabel>{0} entrou</GTFO_JoinRequest_AcceptedLetterLabel>
+  <GTFO_JoinRequest_AcceptedLetterText>{0} foi aceito(a) e está chegando na sua colônia.</GTFO_JoinRequest_AcceptedLetterText>
+  <GTFO_JoinRequest_DeclinedMsg>Você recusou o pedido de {0} para se juntar à colônia.</GTFO_JoinRequest_DeclinedMsg>
+</LanguageData>

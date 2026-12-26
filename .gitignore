@@ -1,0 +1,23 @@
+# AI / Agent folders and files (never sync)
+.agents/
+.agent/
+_agents/
+_agent/
+.gemini/
+.claude/
+.cursor/
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+
+# Build outputs and IDE artifacts
+Source/**/bin/
+Source/**/obj/
+Source/.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+.DS_Store
+Thumbs.db
